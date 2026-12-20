@@ -1,0 +1,23 @@
+{
+  "name": "dotmail",
+  "version": "1.0.0",
+  "description": "Gmail Dot Generator - Shows all the ways you can add dots to a personal Gmail address",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/0xM0hamed/Dotmail.git"
+  },
+  "keywords": [
+    "gmail",
+    "email",
+    "generator"
+  ],
+  "author": "0xM0hamed",
+  "license": "MIT",
+  "dependencies": {
+    "@vercel/analytics": "^1.4.1"
+  }
+}
